@@ -12,3 +12,4 @@ ios/DerivedData/
 docs/*.docx
 docs/gerar_documento.js
 docs/trello-cards.md
+docs/gerar_relatorio.js
